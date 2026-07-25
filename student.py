@@ -2,8 +2,8 @@ import streamlit as st
 import pandas as pd
 import joblib
 
-model = joblib.load(r"C:\Users\sonia\Downloads\ml learning\advance\student_model.pkl")
-scaler= joblib.load(r"C:\Users\sonia\Downloads\ml learning\advance\scaler.pkl")
+model = joblib.load("student_model.pkl")
+scaler= joblib.load("scaler.pkl")
 
 st.title("student pass prediction")
 
